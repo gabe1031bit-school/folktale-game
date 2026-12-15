@@ -75,13 +75,6 @@ while gameIsRunning == True:
                 keys = keys + 1
                 room1Completed = True
                 room = "intro"
-            elif ansRoom1 == "virtualclassroomsarmsarm":
-                print("dev mode enabled! :)")
-                # debugging and time saving purposes
-                room1Completed = True
-                room2Completed = True
-                room3Completed = True
-                keys = 3
             else: 
                 print("Invalid answer.")
         else:
